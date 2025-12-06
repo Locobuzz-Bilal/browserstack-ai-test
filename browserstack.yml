@@ -1,0 +1,22 @@
+userName: bilalshaikh_dnxmU6
+accessKey: y8hvtC4MqnWAs943YGZ4
+
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: Chrome
+  - os: OS X
+    osVersion: Monterey
+    browserName: Safari
+  - deviceName: iPhone 14
+    osVersion: 16
+    browserName: Safari
+  - deviceName: Samsung Galaxy S23
+    osVersion: 13.0
+    browserName: Chrome
+
+projectName: BrowserStack AI Login
+buildName: CrossBrowser-AI-Agent-Build
+sessionName: Login with AI Agent
+aiAuthoring: true
+browserstackLocal: false
